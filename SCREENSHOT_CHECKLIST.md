@@ -98,6 +98,32 @@ This checklist contains every screen to capture for the **SerbiSure User Manual*
 | - [ ] | **4** | Cancel a Public Post | Mobile app screen showing cancel a public post | `docs/homeowner/08-managing-own-posts/screenshots/4.png` |
 | - [ ] | **5** | Confirm Hire and Set Schedule Dates | Mobile app screen showing confirm hire and set schedule dates | `docs/homeowner/08-managing-own-posts/screenshots/5.png` |
 
+### Module: Explore & Saved Swipe Deck (`homeowner/09-explore-and-saved-swipe-deck`)
+
+| Status | Step | Step Title | Screen to Capture / Preparation | Target Image Destination |
+| :---: | :---: | :--- | :--- | :--- |
+| - [ ] | **1** | Swipe Through Candidates in Explore | Mobile app screen showing swipe through candidates in explore | `docs/homeowner/09-explore-and-saved-swipe-deck/screenshots/1.png` |
+| - [ ] | **2** | Inspect Role Details & Message Kasambahay | Mobile app screen showing inspect role details & message kasambahay | `docs/homeowner/09-explore-and-saved-swipe-deck/screenshots/2.png` |
+| - [ ] | **3** | Review Saved Candidates in the Saved Tab | Mobile app screen showing review saved candidates in the saved tab | `docs/homeowner/09-explore-and-saved-swipe-deck/screenshots/3.png` |
+
+### Module: Notifications, Language & Privacy Settings (`homeowner/10-notifications-language-and-settings`)
+
+| Status | Step | Step Title | Screen to Capture / Preparation | Target Image Destination |
+| :---: | :---: | :--- | :--- | :--- |
+| - [ ] | **1** | Check In-App Notifications | Mobile app screen showing check in-app notifications | `docs/homeowner/10-notifications-language-and-settings/screenshots/1.png` |
+| - [ ] | **2** | Switch Language (English, Tagalog, Bisaya) & Hide Phone Number | Mobile app screen showing switch language (english, tagalog, bisaya) & hide phone number | `docs/homeowner/10-notifications-language-and-settings/screenshots/2.png` |
+| - [ ] | **3** | Open Support & Legal (App Tutorial & User Manual) | Mobile app screen showing open support & legal (app tutorial & user manual) | `docs/homeowner/10-notifications-language-and-settings/screenshots/3.png` |
+| - [ ] | **4** | Follow the 6-Step Spotlight App Tutorial | Mobile app screen showing follow the 6-step spotlight app tutorial | `docs/homeowner/10-notifications-language-and-settings/screenshots/4.png` |
+| - [ ] | **5** | Browse & Download the SerbiSure User Manual | Mobile app screen showing browse & download the serbisure user manual | `docs/homeowner/10-notifications-language-and-settings/screenshots/5.png` |
+
+### Module: DOLE Contract & Booking Limits (`homeowner/11-dole-contract-and-booking-limits`)
+
+| Status | Step | Step Title | Screen to Capture / Preparation | Target Image Destination |
+| :---: | :---: | :--- | :--- | :--- |
+| - [ ] | **1** | Monthly Short-Term Limit on Job Applications | Mobile app screen showing monthly short-term limit on job applications | `docs/homeowner/11-dole-contract-and-booking-limits/screenshots/1.png` |
+| - [ ] | **2** | Monthly Short-Term Limit on Chat Booking Offers | Mobile app screen showing monthly short-term limit on chat booking offers | `docs/homeowner/11-dole-contract-and-booking-limits/screenshots/2.png` |
+| - [ ] | **3** | Meet the Minimum Monthly Salary for Long-Term Contracts | Mobile app screen showing meet the minimum monthly salary for long-term contracts | `docs/homeowner/11-dole-contract-and-booking-limits/screenshots/3.png` |
+
 
 # 🧹 Kasambahay Guides
 
@@ -195,6 +221,32 @@ This checklist contains every screen to capture for the **SerbiSure User Manual*
 | - [ ] | **2** | View Your Verified Job History and Referrals | Mobile app screen showing view your verified job history and referrals | `docs/kasambahay/10-completed-jobs-and-reviews/screenshots/2.png` |
 | - [ ] | **3** | Review Your Experience and Refer the Homeowner | Mobile app screen showing review your experience and refer the homeowner | `docs/kasambahay/10-completed-jobs-and-reviews/screenshots/3.png` |
 
+### Module: Explore & Saved Swipe Deck (`kasambahay/11-explore-and-saved-swipe-deck`)
+
+| Status | Step | Step Title | Screen to Capture / Preparation | Target Image Destination |
+| :---: | :---: | :--- | :--- | :--- |
+| - [ ] | **1** | Browse Listings on the Explore Swipe Deck | Mobile app screen showing browse listings on the explore swipe deck | `docs/kasambahay/11-explore-and-saved-swipe-deck/screenshots/1.png` |
+| - [ ] | **2** | View Full Role Details & Start a Chat | Mobile app screen showing view full role details & start a chat | `docs/kasambahay/11-explore-and-saved-swipe-deck/screenshots/2.png` |
+| - [ ] | **3** | Manage Bookmarked Listings in the Saved Tab | Mobile app screen showing manage bookmarked listings in the saved tab | `docs/kasambahay/11-explore-and-saved-swipe-deck/screenshots/3.png` |
+
+### Module: Notifications, Language & Privacy Settings (`kasambahay/12-notifications-language-and-settings`)
+
+| Status | Step | Step Title | Screen to Capture / Preparation | Target Image Destination |
+| :---: | :---: | :--- | :--- | :--- |
+| - [ ] | **1** | View Verification & Booking Notifications | Mobile app screen showing view verification & booking notifications | `docs/kasambahay/12-notifications-language-and-settings/screenshots/1.png` |
+| - [ ] | **2** | Change App Language (English, Tagalog, Bisaya) & Phone Privacy | Mobile app screen showing change app language (english, tagalog, bisaya) & phone privacy | `docs/kasambahay/12-notifications-language-and-settings/screenshots/2.png` |
+| - [ ] | **3** | Access App Tutorial & User Manual in Support & Legal | Mobile app screen showing access app tutorial & user manual in support & legal | `docs/kasambahay/12-notifications-language-and-settings/screenshots/3.png` |
+| - [ ] | **4** | Step Through the Interactive App Tutorial | Mobile app screen showing step through the interactive app tutorial | `docs/kasambahay/12-notifications-language-and-settings/screenshots/4.png` |
+| - [ ] | **5** | Read & Download the SerbiSure User Manual | Mobile app screen showing read & download the serbisure user manual | `docs/kasambahay/12-notifications-language-and-settings/screenshots/5.png` |
+
+### Module: DOLE Contract & Booking Limits (`kasambahay/13-dole-contract-and-booking-limits`)
+
+| Status | Step | Step Title | Screen to Capture / Preparation | Target Image Destination |
+| :---: | :---: | :--- | :--- | :--- |
+| - [ ] | **1** | Monthly Short-Term Limit When Applying or Confirming | Mobile app screen showing monthly short-term limit when applying or confirming | `docs/kasambahay/13-dole-contract-and-booking-limits/screenshots/1.png` |
+| - [ ] | **2** | Transitioning from Short-Term to a Long-Term DOLE Contract | Mobile app screen showing transitioning from short-term to a long-term dole contract | `docs/kasambahay/13-dole-contract-and-booking-limits/screenshots/2.png` |
+| - [ ] | **3** | Minimum Monthly Wage Protection (₱6,500 / Month) | Mobile app screen showing minimum monthly wage protection (₱6,500 / month) | `docs/kasambahay/13-dole-contract-and-booking-limits/screenshots/3.png` |
+
 
 # 🏛️ Admin / Barangay Guides
 
@@ -266,4 +318,4 @@ This checklist contains every screen to capture for the **SerbiSure User Manual*
 
 
 ---
-**Total Steps in Manual**: 113 steps across all modules.
+**Total Steps in Manual**: 135 steps across all modules.
